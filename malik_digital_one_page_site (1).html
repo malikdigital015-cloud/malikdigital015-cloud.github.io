@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MALIK DIGITAL — Communication & Social Media</title>
+  <meta name="description" content="MALIK DIGITAL — Community management, audit digital, conception d'affiches & logos, stratégie publicitaire. Votre image mérite d'être remarquée.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --yellow: #F4D000;
+      --teal: #0A7C7B;
+      --white: #FFFFFF;
+      --black: #111111;
+      --max-width: 1100px;
+      --radius: 14px;
+      --shadow: 0 8px 30px rgba(10,124,123,0.12);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:#fff;color:var(--black);line-height:1.5}
+    .wrap{max-width:var(--max-width);margin:0 auto;padding:30px}
+
+    header{background:linear-gradient(180deg,var(--teal),#0b8c8b 120px);padding:18px 0}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{height:58px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600;margin-left:18px}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:46px 0}
+    .hero h1{font-size:34px;color:var(--white);margin:0 0 12px}
+    .hero p{color:rgba(255,255,255,0.95);margin:0 0 20px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--yellow);border:none;padding:12px 18px;border-radius:10px;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;border:2px solid rgba(255,255,255,0.18);color:var(--white)}
+
+    .card{background:var(--white);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:30px 0}
+    .service{padding:18px;border-radius:12px;border:1px solid #f0f0f0}
+    .service h3{margin:0 0 8px}
+
+    .about{display:flex;gap:22px;align-items:center;margin:24px 0}
+    .about img{width:220px;border-radius:12px}
+
+    .contact{display:grid;grid-template-columns:1fr 320px;gap:20px;margin:30px 0}
+    .contact .card{height:100%}
+    .contact a.whatsapp{display:inline-block;background:var(--teal);color:var(--white);padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    footer{padding:30px 0;border-top:1px solid #eee;margin-top:40px}
+
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:560px){
+      .services{grid-template-columns:1fr}
+      .brand img{height:46px}
+      .hero h1{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <!-- Remplacez le chemin du logo par votre fichier réel -->
+        <img src="Malik_digital_logo.png" alt="MALIK DIGITAL logo">
+        <div style="color:var(--white)"><strong>MALIK DIGITAL</strong><div style="font-size:12px;opacity:0.9">Votre image mérite d'être remarquée</div></div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="wrap hero">
+      <div>
+        <h1>Nous développons votre présence sur les réseaux sociaux</h1>
+        <p>Community management, conception visuelle, stratégie publicitaire et audits de communication — tout ce dont votre marque a besoin pour être remarquée et convertie.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Contactez-nous</a>
+          <a class="btn secondary" href="#services">Voir nos services</a>
+        </div>
+      </div>
+
+      <div class="card" style="color:var(--black)">
+        <h3 style="margin-top:0">Offre de lancement</h3>
+        <p style="margin:6px 0 14px">Pack visibilité — 1 mois de community management + 2 créations d’affiches + optimisation d’une campagne publicitaire. Prix à discuter.</p>
+        <ul style="padding-left:18px;margin:0 0 14px">
+          <li>Plan de contenu 12 posts</li>
+          <li>Création visuelle & logos</li>
+          <li>Suivi des performances</li>
+        </ul>
+        <a class="whatsapp" href="https://wa.me/22674887583" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="services">
+      <h2>Nos services</h2>
+      <div class="services">
+        <div class="service card">
+          <h3>Community Management</h3>
+          <p>Animation de pages, calendrier éditorial, modération, et croissance de votre audience.</p>
+        </div>
+        <div class="service card">
+          <h3>Audit de Communication</h3>
+          <p>Analyse complète, recommandations actionnables et plan d'amélioration.</p>
+        </div>
+        <div class="service card">
+          <h3>Conception d’Affiches & Logo</h3>
+          <p>Design sur-mesure pour vos campagnes, événements et identité visuelle.</p>
+        </div>
+        <div class="service card">
+          <h3>Stratégie & Campagnes Publicitaires</h3>
+          <p>Configuration, ciblage et optimisation de campagnes sur Facebook & Instagram.</p>
+        </div>
+        <div class="service card">
+          <h3>Boost & Gestion des Ads</h3>
+          <p>Boosts optimisés pour maximiser votre retour sur investissement.</p>
+        </div>
+        <div class="service card">
+          <h3>Conseil & Formation</h3>
+          <p>Formations courtes pour vos équipes sur les bonnes pratiques réseaux sociaux.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Exemples & Résultats</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+        <div class="card" style="min-height:120px;display:flex;align-items:center;justify-content:center">Affiche: Lancement produit</div>
+        <div class="card" style="min-height:120px;display:flex;align-items:center;justify-content:center">Post: Augmentation engagement +120%</div>
+        <div class="card" style="min-height:120px;display:flex;align-items:center;justify-content:center">Logo: Identité complète</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contactez-nous</h2>
+      <div class="contact">
+        <div class="card">
+          <h3>Parlons de votre projet</h3>
+          <p>Expliquez-nous votre besoin (objectif, audience, budget approximatif). Nous préparons une proposition claire et rapide.</p>
+          <form onsubmit="event.preventDefault();alert('Merci ! Nous vous répondrons sur WhatsApp.');window.open('https://wa.me/22674887583');">
+            <div style="display:flex;gap:8px;margin-bottom:8px">
+              <input required placeholder="Nom" style="flex:1;padding:10px;border-radius:8px;border:1px solid #ddd">
+              <input required placeholder="Téléphone" style="flex:1;padding:10px;border-radius:8px;border:1px solid #ddd">
+            </div>
+            <textarea required placeholder="Votre message / besoin" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;height:100px"></textarea>
+            <div style="margin-top:10px">
+              <button class="btn" type="submit">Envoyer sur WhatsApp</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Contact rapide</h3>
+          <p><strong>WhatsApp :</strong> <a href="https://wa.me/22674887583" target="_blank">(+226) 74 88 75 83</a></p>
+          <p><strong>Localisation :</strong> Burkina Faso</p>
+          <p style="margin-top:12px">Nous répondons généralement dans la journée pendant les heures ouvrées.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <strong>MALIK DIGITAL</strong><div style="font-size:13px;opacity:0.8">Votre image mérite d'être remarquée</div>
+      </div>
+      <div style="font-size:13px;opacity:0.9">© <span id="year"></span> MALIK DIGITAL — Tous droits réservés</div>
+    </div>
+    <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div>
+        <strong>MALIK DIGITAL</strong><div style="font-size:13px;opacity:0.8">Votre image mérite d'être remarquée</div>
+      </div>
+      <div style="display:flex;gap:16px;font-size:14px">
+        <a href="https://www.facebook.com/malikdigital0/" target="_blank" style="color:var(--teal);text-decoration:none;font-weight:600">Facebook</a>
+        <a href="https://www.instagram.com/malikdigital_insta?igsh=MTNxOGg2bGh5NHcwcg==" target="_blank" style="color:var(--teal);text-decoration:none;font-weight:600">Instagram</a>
+        <a href="https://wa.me/22674887583" target="_blank" style="color:var(--teal);text-decoration:none;font-weight:600">WhatsApp</a>
+      </div>
+      <div style="font-size:13px;opacity:0.9">© <span id="year"></span> MALIK DIGITAL — Tous droits réservés</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
